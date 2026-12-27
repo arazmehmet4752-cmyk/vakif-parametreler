@@ -1,7 +1,7 @@
 GuncelVersiyon|1.1
 Brüt Asgari Ücret Tutarı|33030,00
 VAKIF|0007429
-ADEM-SODAM|1025454
+ADEM - SODAM|1025454
 VEFA PROJE|1039348
 DİĞER (AŞEVİ VB…....)|
 Vakıf Müdürü|1344.04
